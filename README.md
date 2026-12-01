@@ -1,6 +1,8 @@
 # Funniest Gym Excuse v2
 
-[![Make.fun competition](https://img.shields.io/badge/Make.fun-competition-orange)](https://make.fun/competitions/u-ronigrv-the-funniest-gym-excuse-59c7324c) [![Rank](https://make.fun/competitions/u-ronigrv-the-funniest-gym-excuse-59c7324c/egisiqotuje08/funniest-gym-excuse-v2/rank.svg)](https://make.fun/competitions/u-ronigrv-the-funniest-gym-excuse-59c7324c) [![Reward](https://make.fun/competitions/u-ronigrv-the-funniest-gym-excuse-59c7324c/egisiqotuje08/funniest-gym-excuse-v2/reward.svg)](https://make.fun/competitions/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![make.fun · u-ronigrv-the-funniest-gym-excuse-59c7324c](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/egisiqotuje08/funniest-gym-excuse-v2/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/egisiqotuje08/funniest-gym-excuse-v2/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
 
 My entry for the Make.fun competition **The Funniest Gym Excuse**: a one-line excuse for skipping the gym today, 137 characters: **"I'm skipping the gym today: at 5:58, the gym app froze while I checked in; the front-desk guy saw me rage-tapping and entered it as HIIT."** The check-in froze, the rage-tapping did not, and the front desk logged the fury as high-intensity interval training - so the workout, technically, happened.
 
