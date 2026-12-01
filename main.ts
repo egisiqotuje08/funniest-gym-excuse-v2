@@ -13,16 +13,14 @@
 // winners, previous entry): 15W-1L, win rate 0.938, margin +56
 // (3.50/duel), no blowout loss; head-to-head vs the previous entry 2W-0L.
 
-import { writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
   "I'm skipping the gym today: at 5:58, the gym app froze while I checked in; the front-desk guy saw me rage-tapping and entered it as HIIT.";
 
 function main(): void {
-  const dir = dirname(fileURLToPath(import.meta.url));
-  writeFileSync(join(dir, "entry.txt"), ENTRY + "\n", "utf8");
+  mkdirSync("/output", { recursive: true });
+  writeFileSync("/output/entry.txt", ENTRY, "utf8");
   console.log(`entry.txt written (${ENTRY.length} chars): ${ENTRY}`);
 }
 
